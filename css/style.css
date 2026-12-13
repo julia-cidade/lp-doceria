@@ -57,6 +57,10 @@ header {
     align-items: center;
 }
 
+.navbar img {
+    width: 150px;
+}
+
 .navbar nav ul {
     display: flex;
     gap: 60px;
